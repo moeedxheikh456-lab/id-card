@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ID Card</title>
+
+<style>
+
+body{
+    background:#dcdcdc;
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Card Container */
+.id-card{
+    width:420px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0px 5px 20px rgba(0,0,0,0.2);
+    overflow:hidden;
+    border:2px solid #ccc;
+}
+
+/* Header */
+.card-header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+
+.card-header h2{
+    margin:0;
+}
+
+.card-header p{
+    margin:0;
+    font-size:14px;
+}
+
+/* Body */
+.card-body{
+    display:flex;
+    padding:15px;
+}
+
+/* Photo */
+.photo img{
+    width:120px;
+    height:140px;
+    border:2px solid #999;
+    border-radius:5px;
+}
+
+/* Details */
+.details{
+    margin-left:15px;
+    font-size:14px;
+}
+
+.details p{
+    margin:6px 0;
+}
+
+.label{
+    font-weight:bold;
+}
+
+/* Footer */
+.card-footer{
+    background:#f1f1f1;
+    text-align:center;
+    font-size:12px;
+    padding:8px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="id-card">
+
+<div class="card-header">
+<h2>National Identity Card</h2>
+
+</div>
+
+<div class="card-body">
+
+<div class="photo">
+<img src="https://via.placeholder.com/120x140">
+</div>
+
+<div class="details">
+<p><span class="label">Name:</span> Moeed Ahmad</p>
+<p><span class="label">Father Name:</span> Ahmad Ali</p>
+<p><span class="label">Date of Birth:</span> 01-01-2008</p>
+<p><span class="label">Gender:</span> Male</p>
+<p><span class="label">ID Number:</span> 12345-6789012-3</p>
+<p><span class="label">Nationality:</span> Pakistani</p>
+</div>
+
+</div>
+
+<div class="card-footer">
+
+</div>
+
+</div>
+
+</body>
+</html>
